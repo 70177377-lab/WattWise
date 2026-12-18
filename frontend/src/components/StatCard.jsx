@@ -21,13 +21,13 @@ export default function StatCard({
 
   return (
     <div className="saas-card-hover group relative overflow-hidden p-5">
-      <div className="flex items-start justify-between gap-3">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+      <div className="flex items-start justify-between gap-2.5">
+        <div className="min-w-0 flex-1">
+          <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
             {title}
           </p>
-          <div className="mt-2.5 flex items-baseline gap-1.5">
-            <span className="tabular-nums text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+          <div className="mt-2.5 flex flex-wrap items-baseline gap-1.5">
+            <span className="tabular-nums text-xl font-bold tracking-tight text-slate-900 dark:text-white xl:text-2xl">
               {value}
             </span>
             {unit && (
@@ -39,9 +39,9 @@ export default function StatCard({
         </div>
 
         <div
-          className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border bg-gradient-to-br ${accentMap[accent] || accentMap.emerald} transition-transform duration-200 group-hover:scale-105`}
+          className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border bg-gradient-to-br ${accentMap[accent] || accentMap.emerald} transition-transform duration-200 group-hover:scale-105`}
         >
-          {Icon && <Icon className="h-5 w-5" />}
+          {Icon && <Icon className="h-4.5 w-4.5" />}
         </div>
       </div>
 
