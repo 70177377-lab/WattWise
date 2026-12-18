@@ -11,10 +11,10 @@ export default function StatCard({
   accent = 'emerald',
 }) {
   const accentMap = {
-    emerald: 'from-emerald-500/20 to-teal-500/5 text-emerald-500 border-emerald-500/20',
-    cyan: 'from-cyan-500/20 to-sky-500/5 text-cyan-400 border-cyan-500/20',
-    amber: 'from-amber-500/20 to-orange-500/5 text-amber-400 border-amber-500/20',
-    violet: 'from-violet-500/20 to-indigo-500/5 text-violet-400 border-violet-500/20',
+    emerald: 'from-amber-500/25 to-amber-500/5 text-amber-400 border-amber-500/30',
+    cyan: 'from-zinc-400/20 to-zinc-500/5 text-zinc-300 border-white/15',
+    amber: 'from-orange-400/25 to-amber-500/5 text-amber-300 border-amber-400/30',
+    violet: 'from-amber-300/20 to-zinc-500/5 text-amber-200 border-amber-300/25',
   };
 
   const positiveIsGood = typeof trend === 'number';

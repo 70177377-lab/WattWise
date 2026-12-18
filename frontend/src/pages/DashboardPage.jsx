@@ -207,12 +207,12 @@ export default function DashboardPage() {
               <AreaChart data={chartSeries} margin={{ top: 10, right: 12, left: -12, bottom: 0 }}>
                 <defs>
                   <linearGradient id="kwhGradient" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#CFB97E" stopOpacity={0.45} />
-                    <stop offset="95%" stopColor="#CFB97E" stopOpacity={0.0} />
+                    <stop offset="5%" stopColor="#F59E0B" stopOpacity={0.5} />
+                    <stop offset="95%" stopColor="#F59E0B" stopOpacity={0.02} />
                   </linearGradient>
                   <linearGradient id="peakGradient" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#355E58" stopOpacity={0.38} />
-                    <stop offset="95%" stopColor="#355E58" stopOpacity={0.0} />
+                    <stop offset="5%" stopColor="#A1A1AA" stopOpacity={0.28} />
+                    <stop offset="95%" stopColor="#A1A1AA" stopOpacity={0.0} />
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.14)" vertical={false} />
@@ -230,10 +230,10 @@ export default function DashboardPage() {
                 />
                 <Tooltip
                   contentStyle={{
-                    backgroundColor: '#132622',
-                    borderColor: 'rgba(207,185,126,0.45)',
+                    backgroundColor: '#141417',
+                    borderColor: 'rgba(245,158,11,0.4)',
                     borderRadius: '12px',
-                    color: '#F4EFE0',
+                    color: '#F4F4F5',
                     fontSize: '12px',
                   }}
                 />
@@ -241,7 +241,7 @@ export default function DashboardPage() {
                   type="monotone"
                   dataKey="kwh"
                   name="Total kWh"
-                  stroke="#CFB97E"
+                  stroke="#FFA726"
                   strokeWidth={2.5}
                   fill="url(#kwhGradient)"
                 />
@@ -249,7 +249,7 @@ export default function DashboardPage() {
                   type="monotone"
                   dataKey="peak_kwh"
                   name="Peak kWh"
-                  stroke="#5D948B"
+                  stroke="#A1A1AA"
                   strokeWidth={1.8}
                   fill="url(#peakGradient)"
                 />

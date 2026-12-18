@@ -8,10 +8,10 @@ import DemoBanner from '../components/DemoBanner';
 import { LoadingCards, LoadingPanel } from '../components/LoadingSkeleton';
 
 const SCENARIO_COLORS = {
-  current: '#355E58',
-  simulated: '#B89D47',
-  best_case: '#CFB97E',
-  high_usage: '#C97B63',
+  current: '#52525B',
+  simulated: '#FFA726',
+  best_case: '#FCD34D',
+  high_usage: '#EF4444',
 };
 
 export default function SimulatorPage() {
@@ -191,16 +191,16 @@ export default function SimulatorPage() {
                   <Tooltip
                     formatter={(val) => `${currency}${Number(val).toFixed(2)}`}
                     contentStyle={{
-                      backgroundColor: '#132622',
-                      borderColor: 'rgba(207,185,126,0.45)',
+                      backgroundColor: '#141417',
+                      borderColor: 'rgba(245,158,11,0.4)',
                       borderRadius: '10px',
-                      color: '#F4EFE0',
+                      color: '#F4F4F5',
                       fontSize: '12px',
                     }}
                   />
-                  <Bar dataKey="estimated_bill" name="Estimated Bill" radius={[6, 6, 0, 0]}>
+                  <Bar dataKey="estimated_bill" name="Estimated Bill" radius={[8, 8, 0, 0]}>
                     {scenarios.map((entry) => (
-                      <Cell key={entry.key} fill={SCENARIO_COLORS[entry.key] || '#B89D47'} />
+                      <Cell key={entry.key} fill={SCENARIO_COLORS[entry.key] || '#F59E0B'} />
                     ))}
                   </Bar>
                 </BarChart>

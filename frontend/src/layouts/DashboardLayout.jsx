@@ -74,34 +74,34 @@ export default function DashboardLayout() {
   };
 
   return (
-    <div className="flex min-h-screen bg-[#F5F0E3] text-[#182E2B] dark:bg-navy-950 dark:text-[#F4EFE0]">
+    <div className="flex min-h-screen bg-[#F6F6F7] text-zinc-900 dark:bg-[#09090B] dark:text-zinc-100">
       {/* Mobile Overlay */}
       {mobileOpen && (
         <div
-          className="fixed inset-0 z-40 bg-[#0C1917]/70 backdrop-blur-xs lg:hidden"
+          className="fixed inset-0 z-40 bg-black/75 backdrop-blur-xs lg:hidden"
           onClick={() => setMobileOpen(false)}
         />
       )}
 
       {/* Sidebar */}
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex flex-col border-r border-[#DFD4B7] bg-[#FFFDF7] transition-all duration-300 dark:border-[#355E58]/50 dark:bg-navy-900 lg:static ${
+        className={`fixed inset-y-0 left-0 z-50 flex flex-col border-r border-zinc-200/90 bg-white transition-all duration-300 dark:border-white/[0.08] dark:bg-[#101013] lg:static ${
           collapsed ? 'w-20' : 'w-68'
         } ${mobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}
         style={!collapsed ? { width: '17rem' } : undefined}
       >
         {/* Brand Header */}
-        <div className="flex h-16 items-center justify-between border-b border-[#DFD4B7] px-4 dark:border-[#355E58]/50">
+        <div className="flex h-16 items-center justify-between border-b border-zinc-200/90 px-4 dark:border-white/[0.08]">
           <div className="flex items-center gap-3 overflow-hidden">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#B89D47] to-[#355E58] text-[#FFFDF7] shadow-glow">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#F59E0B] to-[#FFB338] text-[#09090B] shadow-glow">
               <Zap className="h-5 w-5" />
             </div>
             {!collapsed && (
               <div className="truncate">
-                <span className="font-display block text-lg font-bold tracking-tight text-[#182E2B] dark:text-[#F4EFE0]">
-                  Watt<span className="text-[#B89D47] dark:text-[#CFB97E]">Wise</span>
+                <span className="font-display block text-lg font-bold tracking-tight text-zinc-900 dark:text-white">
+                  Watt<span className="text-amber-500">Wise</span>
                 </span>
-                <span className="block text-[10px] font-semibold uppercase tracking-widest text-[#355E58] dark:text-[#8ABBB2]">
+                <span className="block text-[10px] font-semibold uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
                   Smart Energy AI
                 </span>
               </div>
@@ -137,10 +137,10 @@ export default function DashboardLayout() {
                 onClick={() => setMobileOpen(false)}
                 title={collapsed ? item.label : undefined}
                 className={({ isActive }) =>
-                  `group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-all ${
+                  `group flex items-center gap-3 rounded-full px-3.5 py-2.5 text-sm font-medium transition-all ${
                     isActive
-                      ? 'bg-gradient-to-r from-emerald-500/15 to-teal-500/5 text-emerald-600 shadow-xs ring-1 ring-emerald-500/30 dark:text-emerald-400'
-                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-navy-800/80 dark:hover:text-slate-100'
+                      ? 'bg-gradient-to-r from-white/10 to-white/[0.03] text-amber-400 shadow-xs ring-1 ring-white/15 dark:text-amber-400'
+                      : 'text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/[0.05] dark:hover:text-zinc-100'
                   }`
                 }
               >
@@ -157,9 +157,9 @@ export default function DashboardLayout() {
         </nav>
 
         {/* User Footer */}
-        <div className="border-t border-[#DFD4B7] p-3 dark:border-[#355E58]/50">
+        <div className="border-t border-zinc-200/90 p-3 dark:border-white/[0.08]">
           {!collapsed && (
-            <div className="mb-2.5 flex items-center gap-3 rounded-xl bg-[#EFE6CC]/70 p-2.5 dark:bg-navy-850">
+            <div className="mb-2.5 flex items-center gap-3 rounded-2xl bg-zinc-100 p-2.5 dark:bg-[#1A1A1E]">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-500/20 text-xs font-bold text-emerald-500">
                 {initials}
               </div>
@@ -188,17 +188,17 @@ export default function DashboardLayout() {
       {/* Main Content Shell */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top Navigation */}
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-[#DFD4B7] bg-[#FFFDF7]/90 px-4 backdrop-blur-md dark:border-[#355E58]/50 dark:bg-navy-900/90 sm:px-6">
+        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-zinc-200/90 bg-white/90 px-4 backdrop-blur-md dark:border-white/[0.08] dark:bg-[#09090B]/90 sm:px-6">
           <div className="flex items-center gap-3">
             <button
               onClick={() => setMobileOpen(true)}
-              className="rounded-xl p-2 text-slate-500 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-navy-800 lg:hidden"
+              className="rounded-xl p-2 text-zinc-500 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-white/5 lg:hidden"
               aria-label="Open menu"
             >
               <Menu className="h-5 w-5" />
             </button>
             <div>
-              <h1 className="font-display text-lg font-bold tracking-tight text-[#182E2B] dark:text-[#F4EFE0] sm:text-xl">
+              <h1 className="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-white sm:text-xl">
                 {pageTitle}
               </h1>
             </div>
@@ -207,7 +207,7 @@ export default function DashboardLayout() {
           <div className="flex items-center gap-2 sm:gap-3">
             <button
               onClick={() => setLogModalOpen(true)}
-              className="saas-btn-primary hidden px-3.5 py-2 text-xs sm:inline-flex"
+              className="saas-btn-primary hidden rounded-full px-4 py-2 text-xs sm:inline-flex"
             >
               <Plus className="h-3.5 w-3.5" />
               Log Reading
@@ -215,7 +215,7 @@ export default function DashboardLayout() {
 
             <button
               onClick={toggleTheme}
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#DFD4B7] bg-[#F5F0E3] text-[#355E58] transition hover:border-[#B89D47] hover:text-[#B89D47] dark:border-[#355E58]/60 dark:bg-navy-850 dark:text-[#CFB97E]"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200 bg-zinc-50 text-zinc-600 transition hover:border-amber-500/50 hover:text-amber-500 dark:border-white/10 dark:bg-[#16161A] dark:text-zinc-300"
               aria-label="Toggle color theme"
               title={`Switch to ${settings.theme === 'dark' ? 'Light' : 'Dark'} mode`}
             >
@@ -224,7 +224,7 @@ export default function DashboardLayout() {
 
             <NavLink
               to="/notifications"
-              className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-[#DFD4B7] bg-[#F5F0E3] text-[#355E58] transition hover:border-[#B89D47] hover:text-[#B89D47] dark:border-[#355E58]/60 dark:bg-navy-850 dark:text-[#CFB97E]"
+              className="relative flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200 bg-zinc-50 text-zinc-600 transition hover:border-amber-500/50 hover:text-amber-500 dark:border-white/10 dark:bg-[#16161A] dark:text-zinc-300"
               aria-label="Notifications"
             >
               <Bell className="h-4 w-4" />

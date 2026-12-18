@@ -5,9 +5,9 @@ export default function EfficiencyGauge({ score = 80 }) {
   const offset = circumference - (clamped / 100) * circumference;
 
   const getGrade = (val) => {
-    if (val >= 85) return { label: 'Optimal', color: '#CFB97E', badge: 'text-emerald-400 bg-emerald-500/15' };
-    if (val >= 70) return { label: 'Efficient', color: '#B89D47', badge: 'text-cyan-400 bg-cyan-500/15' };
-    if (val >= 50) return { label: 'Moderate', color: '#5D948B', badge: 'text-amber-400 bg-amber-500/15' };
+    if (val >= 85) return { label: 'Optimal', color: '#FFA726', badge: 'text-amber-400 bg-amber-500/15' };
+    if (val >= 70) return { label: 'Efficient', color: '#F59E0B', badge: 'text-amber-300 bg-amber-500/15' };
+    if (val >= 50) return { label: 'Moderate', color: '#A1A1AA', badge: 'text-zinc-300 bg-zinc-500/15' };
     return { label: 'Needs Attention', color: '#F43F5E', badge: 'text-rose-400 bg-rose-500/15' };
   };
 
