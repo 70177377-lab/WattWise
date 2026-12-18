@@ -74,34 +74,34 @@ export default function DashboardLayout() {
   };
 
   return (
-    <div className="flex min-h-screen bg-slate-50 text-slate-900 dark:bg-navy-950 dark:text-slate-100">
+    <div className="flex min-h-screen bg-[#F5F0E3] text-[#182E2B] dark:bg-navy-950 dark:text-[#F4EFE0]">
       {/* Mobile Overlay */}
       {mobileOpen && (
         <div
-          className="fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-xs lg:hidden"
+          className="fixed inset-0 z-40 bg-[#0C1917]/70 backdrop-blur-xs lg:hidden"
           onClick={() => setMobileOpen(false)}
         />
       )}
 
       {/* Sidebar */}
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex flex-col border-r border-slate-200/80 bg-white transition-all duration-300 dark:border-slate-800/80 dark:bg-navy-900 lg:static ${
+        className={`fixed inset-y-0 left-0 z-50 flex flex-col border-r border-[#DFD4B7] bg-[#FFFDF7] transition-all duration-300 dark:border-[#355E58]/50 dark:bg-navy-900 lg:static ${
           collapsed ? 'w-20' : 'w-68'
         } ${mobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}
         style={!collapsed ? { width: '17rem' } : undefined}
       >
         {/* Brand Header */}
-        <div className="flex h-16 items-center justify-between border-b border-slate-200/80 px-4 dark:border-slate-800/80">
+        <div className="flex h-16 items-center justify-between border-b border-[#DFD4B7] px-4 dark:border-[#355E58]/50">
           <div className="flex items-center gap-3 overflow-hidden">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white shadow-glow">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#B89D47] to-[#355E58] text-[#FFFDF7] shadow-glow">
               <Zap className="h-5 w-5" />
             </div>
             {!collapsed && (
               <div className="truncate">
-                <span className="block text-base font-extrabold tracking-tight text-slate-900 dark:text-white">
-                  Watt<span className="text-emerald-500">Wise</span>
+                <span className="font-display block text-lg font-bold tracking-tight text-[#182E2B] dark:text-[#F4EFE0]">
+                  Watt<span className="text-[#B89D47] dark:text-[#CFB97E]">Wise</span>
                 </span>
-                <span className="block text-[10px] font-semibold uppercase tracking-widest text-slate-400">
+                <span className="block text-[10px] font-semibold uppercase tracking-widest text-[#355E58] dark:text-[#8ABBB2]">
                   Smart Energy AI
                 </span>
               </div>
@@ -157,9 +157,9 @@ export default function DashboardLayout() {
         </nav>
 
         {/* User Footer */}
-        <div className="border-t border-slate-200/80 p-3 dark:border-slate-800/80">
+        <div className="border-t border-[#DFD4B7] p-3 dark:border-[#355E58]/50">
           {!collapsed && (
-            <div className="mb-2.5 flex items-center gap-3 rounded-xl bg-slate-100/80 p-2.5 dark:bg-navy-850">
+            <div className="mb-2.5 flex items-center gap-3 rounded-xl bg-[#EFE6CC]/70 p-2.5 dark:bg-navy-850">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-500/20 text-xs font-bold text-emerald-500">
                 {initials}
               </div>
@@ -188,7 +188,7 @@ export default function DashboardLayout() {
       {/* Main Content Shell */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top Navigation */}
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-slate-200/80 bg-white/85 px-4 backdrop-blur-md dark:border-slate-800/80 dark:bg-navy-900/85 sm:px-6">
+        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-[#DFD4B7] bg-[#FFFDF7]/90 px-4 backdrop-blur-md dark:border-[#355E58]/50 dark:bg-navy-900/90 sm:px-6">
           <div className="flex items-center gap-3">
             <button
               onClick={() => setMobileOpen(true)}
@@ -198,7 +198,7 @@ export default function DashboardLayout() {
               <Menu className="h-5 w-5" />
             </button>
             <div>
-              <h1 className="text-base font-bold tracking-tight text-slate-900 dark:text-white sm:text-lg">
+              <h1 className="font-display text-lg font-bold tracking-tight text-[#182E2B] dark:text-[#F4EFE0] sm:text-xl">
                 {pageTitle}
               </h1>
             </div>
@@ -215,7 +215,7 @@ export default function DashboardLayout() {
 
             <button
               onClick={toggleTheme}
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-600 transition hover:border-emerald-500/40 hover:text-emerald-500 dark:border-slate-700/80 dark:bg-navy-850 dark:text-slate-300"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#DFD4B7] bg-[#F5F0E3] text-[#355E58] transition hover:border-[#B89D47] hover:text-[#B89D47] dark:border-[#355E58]/60 dark:bg-navy-850 dark:text-[#CFB97E]"
               aria-label="Toggle color theme"
               title={`Switch to ${settings.theme === 'dark' ? 'Light' : 'Dark'} mode`}
             >
@@ -224,7 +224,7 @@ export default function DashboardLayout() {
 
             <NavLink
               to="/notifications"
-              className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-600 transition hover:border-emerald-500/40 hover:text-emerald-500 dark:border-slate-700/80 dark:bg-navy-850 dark:text-slate-300"
+              className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-[#DFD4B7] bg-[#F5F0E3] text-[#355E58] transition hover:border-[#B89D47] hover:text-[#B89D47] dark:border-[#355E58]/60 dark:bg-navy-850 dark:text-[#CFB97E]"
               aria-label="Notifications"
             >
               <Bell className="h-4 w-4" />

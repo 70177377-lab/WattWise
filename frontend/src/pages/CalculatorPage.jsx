@@ -84,9 +84,9 @@ export default function CalculatorPage() {
   const currency = settings.currency || '$';
   const breakdownData = result
     ? [
-        { name: 'Energy Cost', value: result.energy_cost, color: '#10B981' },
-        { name: 'Fixed / Additional', value: result.additional_charges, color: '#06B6D4' },
-        { name: 'Tax', value: result.tax_amount, color: '#F59E0B' },
+        { name: 'Energy Cost', value: result.energy_cost, color: '#CFB97E' },
+        { name: 'Fixed / Additional', value: result.additional_charges, color: '#355E58' },
+        { name: 'Tax', value: result.tax_amount, color: '#B89D47' },
       ].filter((x) => x.value > 0)
     : [];
 
@@ -253,10 +253,10 @@ export default function CalculatorPage() {
                         <Tooltip
                           formatter={(v) => `${currency}${Number(v).toFixed(2)}`}
                           contentStyle={{
-                            backgroundColor: '#0A1122',
-                            borderColor: 'rgba(16,185,129,0.35)',
+                            backgroundColor: '#132622',
+                            borderColor: 'rgba(207,185,126,0.45)',
                             borderRadius: '10px',
-                            color: '#F8FAFC',
+                            color: '#F4EFE0',
                             fontSize: '12px',
                           }}
                         />

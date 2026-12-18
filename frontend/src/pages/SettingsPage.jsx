@@ -82,8 +82,8 @@ export default function SettingsPage() {
           >
             <Moon className="h-5 w-5 text-emerald-400" />
             <div>
-              <p className="text-sm font-bold text-slate-900 dark:text-white">Dark Navy & Electric Green</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Premium low-glare SaaS theme</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white">Deep Spruce &amp; Sage Gold</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Editorial dark spruce (#355E58) &amp; pistachio palette</p>
             </div>
           </button>
 
@@ -98,8 +98,8 @@ export default function SettingsPage() {
           >
             <Sun className="h-5 w-5 text-amber-400" />
             <div>
-              <p className="text-sm font-bold text-slate-900 dark:text-white">Clean Light Dashboard</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">Crisp high-contrast daylight theme</p>
+              <p className="text-sm font-bold text-slate-900 dark:text-white">Warm Sage &amp; Ivory</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Soft botanical daylight palette</p>
             </div>
           </button>
         </div>

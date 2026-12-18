@@ -4,42 +4,50 @@
 
 @layer base {
   body {
-    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    letter-spacing: -0.015em;
   }
 
   .tabular-nums {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
     font-variant-numeric: tabular-nums;
   }
 }
 
 @layer components {
   .saas-card {
-    @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm transition-all duration-200
-           dark:border-slate-800/80 dark:bg-navy-900/90 dark:shadow-card;
+    @apply rounded-2xl border border-[#DFD4B7] bg-[#FFFDF7] shadow-sm transition-all duration-200
+           dark:border-[#355E58]/55 dark:bg-[#132622]/95 dark:shadow-card;
   }
 
   .saas-card-hover {
-    @apply saas-card hover:border-emerald-500/40 hover:shadow-md dark:hover:border-emerald-500/40;
+    @apply saas-card hover:border-[#B89D47]/65 hover:shadow-md dark:hover:border-[#CFB97E]/55;
   }
 
   .saas-input {
-    @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900
-           placeholder-slate-400 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20
-           dark:border-slate-700/80 dark:bg-navy-950/70 dark:text-slate-100 dark:placeholder-slate-500
-           dark:focus:border-emerald-400;
+    @apply w-full rounded-xl border border-[#D8CBA8] bg-[#FFFDF7] px-3.5 py-2.5 text-sm text-[#182E2B]
+           placeholder-[#7C8C87] outline-none transition focus:border-[#B89D47] focus:ring-2 focus:ring-[#CFB97E]/30
+           dark:border-[#355E58]/70 dark:bg-[#0C1917]/80 dark:text-[#F4EFE0] dark:placeholder-[#8AA19B]
+           dark:focus:border-[#CFB97E];
   }
 
   .saas-btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500
-           px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200
-           hover:from-emerald-400 hover:to-teal-400 hover:shadow-glow active:scale-[0.98]
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#B89D47] to-[#CFB97E]
+           px-4 py-2.5 text-sm font-bold text-[#0C1917] shadow-sm transition-all duration-200
+           hover:from-[#C7AC57] hover:to-[#DCC893] hover:shadow-glow active:scale-[0.98]
            disabled:cursor-not-allowed disabled:opacity-60;
   }
 
   .saas-btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-slate-100
-           px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-200
-           dark:border-slate-700/80 dark:bg-navy-800 dark:text-slate-200 dark:hover:bg-navy-700
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#D8CBA8] bg-[#EFE6CC]/70
+           px-4 py-2.5 text-sm font-medium text-[#274641] transition hover:bg-[#E7DAC0]
+           dark:border-[#355E58]/75 dark:bg-[#1B3530] dark:text-[#EFE6CC] dark:hover:bg-[#254740]
            disabled:cursor-not-allowed disabled:opacity-60;
   }
 }
@@ -55,10 +63,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.35);
+  background: rgba(53, 94, 88, 0.45);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(16, 185, 129, 0.55);
+  background: rgba(207, 185, 126, 0.7);
 }

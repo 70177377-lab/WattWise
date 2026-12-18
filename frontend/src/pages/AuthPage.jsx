@@ -64,35 +64,35 @@ export default function AuthPage({ initialMode = 'login' }) {
   };
 
   return (
-    <div className="grid min-h-screen bg-navy-950 text-slate-100 lg:grid-cols-2">
+    <div className="grid min-h-screen bg-navy-950 text-[#F4EFE0] lg:grid-cols-2">
       {/* Left Hero Panel */}
-      <div className="relative hidden flex-col justify-between overflow-hidden border-r border-slate-800/80 bg-gradient-to-br from-navy-950 via-navy-900 to-navy-950 p-10 lg:flex">
-        <div className="pointer-events-none absolute -left-24 -top-24 h-96 w-96 rounded-full bg-emerald-500/15 blur-3xl" />
-        <div className="pointer-events-none absolute bottom-10 right-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
+      <div className="relative hidden flex-col justify-between overflow-hidden border-r border-[#355E58]/50 bg-gradient-to-br from-navy-950 via-navy-900 to-navy-950 p-10 lg:flex">
+        <div className="pointer-events-none absolute -left-24 -top-24 h-96 w-96 rounded-full bg-[#CFB97E]/15 blur-3xl" />
+        <div className="pointer-events-none absolute bottom-10 right-10 h-80 w-80 rounded-full bg-[#355E58]/25 blur-3xl" />
 
         <div className="relative flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-500 text-white shadow-glow">
+          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#B89D47] to-[#355E58] text-[#FFFDF7] shadow-glow">
             <Zap className="h-6 w-6" />
           </div>
           <div>
-            <span className="text-xl font-extrabold tracking-tight text-white">
-              Watt<span className="text-emerald-400">Wise</span>
+            <span className="font-display text-2xl font-bold tracking-tight text-[#F4EFE0]">
+              Watt<span className="text-[#CFB97E]">Wise</span>
             </span>
-            <p className="text-[11px] font-semibold uppercase tracking-widest text-slate-400">
+            <p className="text-[11px] font-semibold uppercase tracking-widest text-[#8ABBB2]">
               AI Energy Intelligence
             </p>
           </div>
         </div>
 
         <div className="relative max-w-lg space-y-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-300">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#CFB97E]/35 bg-[#CFB97E]/10 px-3.5 py-1.5 text-xs font-semibold text-[#CFB97E]">
             <Sparkles className="h-3.5 w-3.5" />
             Smart Electricity Monitoring & AI Advisor
           </div>
-          <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-white">
+          <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-[#F4EFE0]">
             Take control of your electricity usage and cut monthly bills.
           </h1>
-          <p className="text-base leading-relaxed text-slate-400">
+          <p className="text-base leading-relaxed text-[#B9C9C4]">
             Track daily kWh consumption, model appliance loads, forecast monthly utility bills, and get tailored energy-saving strategies powered by OpenAI.
           </p>
 
@@ -107,11 +107,11 @@ export default function AuthPage({ initialMode = 'login' }) {
               return (
                 <div
                   key={item.title}
-                  className="rounded-2xl border border-slate-800/80 bg-navy-900/70 p-4 backdrop-blur-sm"
+                  className="rounded-2xl border border-[#355E58]/60 bg-[#132622]/85 p-4 backdrop-blur-sm"
                 >
-                  <Icon className="mb-2 h-5 w-5 text-emerald-400" />
-                  <h3 className="text-sm font-bold text-white">{item.title}</h3>
-                  <p className="mt-1 text-xs text-slate-400">{item.desc}</p>
+                  <Icon className="mb-2 h-5 w-5 text-[#CFB97E]" />
+                  <h3 className="text-sm font-bold text-[#F4EFE0]">{item.title}</h3>
+                  <p className="mt-1 text-xs text-[#9DB5AE]">{item.desc}</p>
                 </div>
               );
             })}

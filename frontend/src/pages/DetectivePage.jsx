@@ -168,15 +168,15 @@ export default function DetectivePage() {
                   <YAxis tick={{ fill: '#94A3B8', fontSize: 11 }} axisLine={false} tickLine={false} />
                   <Tooltip
                     contentStyle={{
-                      backgroundColor: '#0A1122',
-                      borderColor: 'rgba(16,185,129,0.35)',
+                      backgroundColor: '#132622',
+                      borderColor: 'rgba(207,185,126,0.45)',
                       borderRadius: '10px',
-                      color: '#F8FAFC',
+                      color: '#F4EFE0',
                       fontSize: '12px',
                     }}
                   />
-                  <Bar dataKey="expected_baseline_kwh" name="Expected Baseline (kWh)" fill="#06B6D4" radius={[4, 4, 0, 0]} />
-                  <Bar dataKey="measured_kwh" name="Measured / Est. (kWh)" fill="#F59E0B" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="expected_baseline_kwh" name="Expected Baseline (kWh)" fill="#355E58" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="measured_kwh" name="Measured / Est. (kWh)" fill="#CFB97E" radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>

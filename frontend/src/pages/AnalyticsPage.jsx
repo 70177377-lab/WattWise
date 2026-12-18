@@ -191,14 +191,14 @@ export default function AnalyticsPage() {
                 <YAxis tick={{ fill: '#94A3B8', fontSize: 11 }} axisLine={false} tickLine={false} />
                 <Tooltip
                   contentStyle={{
-                    backgroundColor: '#0A1122',
-                    borderColor: 'rgba(16,185,129,0.35)',
+                    backgroundColor: '#132622',
+                    borderColor: 'rgba(207,185,126,0.45)',
                     borderRadius: '12px',
-                    color: '#F8FAFC',
+                    color: '#F4EFE0',
                     fontSize: '12px',
                   }}
                 />
-                <Bar dataKey="kwh" name="Daily kWh" fill="#10B981" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="kwh" name="Daily kWh" fill="#B89D47" radius={[6, 6, 0, 0]} />
                 <Line
                   type="monotone"
                   dataKey="baseline"
@@ -227,15 +227,15 @@ export default function AnalyticsPage() {
                 <YAxis tick={{ fill: '#94A3B8', fontSize: 11 }} axisLine={false} tickLine={false} />
                 <Tooltip
                   contentStyle={{
-                    backgroundColor: '#0A1122',
-                    borderColor: 'rgba(6,182,212,0.35)',
+                    backgroundColor: '#132622',
+                    borderColor: 'rgba(207,185,126,0.45)',
                     borderRadius: '12px',
-                    color: '#F8FAFC',
+                    color: '#F4EFE0',
                     fontSize: '12px',
                   }}
                 />
-                <Bar dataKey="peak_kwh" stackId="a" name="Peak kWh" fill="#F59E0B" radius={[0, 0, 0, 0]} />
-                <Bar dataKey="off_peak_kwh" stackId="a" name="Off-Peak kWh" fill="#06B6D4" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="peak_kwh" stackId="a" name="Peak kWh" fill="#CFB97E" radius={[0, 0, 0, 0]} />
+                <Bar dataKey="off_peak_kwh" stackId="a" name="Off-Peak kWh" fill="#355E58" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>

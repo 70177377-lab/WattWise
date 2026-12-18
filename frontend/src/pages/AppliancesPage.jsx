@@ -27,7 +27,7 @@ const APPLIANCE_PRESETS = [
   { label: 'Other Appliance', wattage: 300, daily_hours: 2 },
 ];
 
-const CHART_COLORS = ['#10B981', '#06B6D4', '#F59E0B', '#8B5CF6', '#EC4899', '#3B82F6', '#84CC16'];
+const CHART_COLORS = ['#CFB97E', '#B89D47', '#355E58', '#5D948B', '#8ABBB2', '#D8C58E', '#7B6528'];
 
 export default function AppliancesPage() {
   const { showToast } = useToast();
@@ -229,14 +229,14 @@ export default function AppliancesPage() {
                     <YAxis tick={{ fill: '#94A3B8', fontSize: 11 }} axisLine={false} tickLine={false} />
                     <Tooltip
                       contentStyle={{
-                        backgroundColor: '#0A1122',
-                        borderColor: 'rgba(16,185,129,0.35)',
+                        backgroundColor: '#132622',
+                        borderColor: 'rgba(207,185,126,0.45)',
                         borderRadius: '12px',
-                        color: '#F8FAFC',
+                        color: '#F4EFE0',
                         fontSize: '12px',
                       }}
                     />
-                    <Bar dataKey="monthly_kwh" name="Monthly kWh" fill="#10B981" radius={[6, 6, 0, 0]} />
+                    <Bar dataKey="monthly_kwh" name="Monthly kWh" fill="#B89D47" radius={[6, 6, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>
@@ -265,10 +265,10 @@ export default function AppliancesPage() {
                       <Tooltip
                         formatter={(v) => `${v} kWh/mo`}
                         contentStyle={{
-                          backgroundColor: '#0A1122',
-                          borderColor: 'rgba(16,185,129,0.35)',
+                          backgroundColor: '#132622',
+                          borderColor: 'rgba(207,185,126,0.45)',
                           borderRadius: '10px',
-                          color: '#F8FAFC',
+                          color: '#F4EFE0',
                           fontSize: '12px',
                         }}
                       />

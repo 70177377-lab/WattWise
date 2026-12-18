@@ -175,14 +175,14 @@ export default function ApplianceHealthPage() {
                         <YAxis tick={{ fill: '#94A3B8', fontSize: 10 }} axisLine={false} tickLine={false} />
                         <Tooltip
                           contentStyle={{
-                            backgroundColor: '#0A1122',
-                            borderColor: 'rgba(16,185,129,0.35)',
+                            backgroundColor: '#132622',
+                            borderColor: 'rgba(207,185,126,0.45)',
                             borderRadius: '8px',
-                            color: '#F8FAFC',
+                            color: '#F4EFE0',
                             fontSize: '11px',
                           }}
                         />
-                        <Line type="monotone" dataKey="daily_kwh" name="Daily kWh" stroke="#10B981" strokeWidth={2} dot={{ r: 3 }} />
+                        <Line type="monotone" dataKey="daily_kwh" name="Daily kWh" stroke="#CFB97E" strokeWidth={2} dot={{ r: 3 }} />
                       </LineChart>
                     </ResponsiveContainer>
                   </div>
