@@ -4,6 +4,7 @@ from openai import APIConnectionError, AuthenticationError, OpenAI, RateLimitErr
 from sqlalchemy.orm import Session
 
 from app.models.entities import AIChatMessage, Appliance, Recommendation, User
+from app.models.schemas import AIChatMessageOut
 from app.services.appliance_service import serialize_appliance
 from app.services.energy_service import _get_effective_records
 from app.services.seed_service import get_or_create_settings, log_activity
@@ -123,8 +124,8 @@ def chat_with_assistant(db: Session, user: User, user_message: str) -> dict:
     log_activity(db, user.id, "Consulted AI Energy Assistant", user_message[:80], "ai")
 
     return {
-        "user_message": user_msg_row,
-        "assistant_message": assistant_msg_row,
+        "user_message": AIChatMessageOut.model_validate(user_msg_row).model_dump(),
+        "assistant_message": AIChatMessageOut.model_validate(assistant_msg_row).model_dump(),
         "model": settings.OPENAI_MODEL,
     }
 
@@ -141,7 +142,7 @@ def get_chat_history(db: Session, user_id: int) -> dict:
     return {
         "openai_configured": settings.is_openai_configured,
         "model": settings.OPENAI_MODEL,
-        "messages": messages,
+        "messages": [AIChatMessageOut.model_validate(m).model_dump() for m in messages],
     }
 
 

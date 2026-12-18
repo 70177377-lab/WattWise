@@ -3,6 +3,7 @@ import re
 from sqlalchemy.orm import Session
 
 from app.models.entities import AIChatMessage, User
+from app.models.schemas import AIChatMessageOut
 from app.services.appliance_health import analyze_appliance_health
 from app.services.bill_simulator import simulate_future_bill
 from app.services.energy_detective import analyze_energy_anomalies
@@ -168,8 +169,8 @@ def coach_chat(db: Session, user: User, message: str, language: str = "auto") ->
     log_activity(db, user.id, "Consulted AI Energy Coach", f"Lang: {resolved_lang} | Source: {source}", "ai")
 
     return {
-        "user_message": user_row,
-        "assistant_message": assistant_row,
+        "user_message": AIChatMessageOut.model_validate(user_row).model_dump(),
+        "assistant_message": AIChatMessageOut.model_validate(assistant_row).model_dump(),
         "language": resolved_lang,
         "direction": direction,
         "response_source": source,
@@ -188,10 +189,11 @@ def get_coach_overview(db: Session, user: User) -> dict:
         .limit(50)
         .all()
     )
+    serialized_history = [AIChatMessageOut.model_validate(m).model_dump() for m in history]
     ctx = _build_coach_context(db, user)
     return {
         "openai_configured": settings.is_openai_configured,
         "model": settings.OPENAI_MODEL,
-        "messages": history,
+        "messages": serialized_history,
         "context_summary": ctx,
     }
