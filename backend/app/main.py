@@ -38,15 +38,23 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-allowed_origins = [
-    settings.FRONTEND_URL,
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-]
+raw_origins = [o.strip().rstrip("/") for o in settings.FRONTEND_URL.split(",") if o.strip()]
+normalized_origins = []
+for origin in raw_origins:
+    if not origin.startswith(("http://", "https://")):
+        origin = f"https://{origin}"
+    normalized_origins.append(origin)
+
+allowed_origins = list(
+    dict.fromkeys(
+        normalized_origins + ["http://localhost:5173", "http://127.0.0.1:5173"]
+    )
+)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=list(dict.fromkeys(allowed_origins)),
+    allow_origins=allowed_origins,
+    allow_origin_regex=r"https://.*\.onrender\.com",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

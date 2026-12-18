@@ -140,3 +140,19 @@ On first startup, WattWise automatically seeds a clearly labeled demo account so
 - **Password:** `Demo@1234`
 
 You can also register a new personal account anytime and log your own kWh meter readings and appliances.
+
+---
+
+## Deploying to Render (Blueprint)
+
+WattWise includes a root [`render.yaml`](./render.yaml) Blueprint that provisions:
+1. **`wattwise-db`**: Managed PostgreSQL database
+2. **`wattwise-api`**: FastAPI Python Web Service (`rootDir: backend`, health check `/api/health`)
+3. **`wattwise-web`**: React/Vite Static Site (`rootDir: frontend`, SPA rewrite `/* -> /index.html`)
+
+### Steps on Render
+1. Go to [https://dashboard.render.com](https://dashboard.render.com) → **New +** → **Blueprint**.
+2. Connect your GitHub repository (`70177377-lab/WattWise`) and select the `main` branch.
+3. When prompted for `OPENAI_API_KEY` (`wattwise-api`), paste your OpenAI key (or leave blank to run with deterministic fallback and add it later in Environment settings).
+4. Click **Apply** — Render will deploy PostgreSQL, the FastAPI backend, and the React frontend automatically.
+5. After deploy, if Render assigns a suffixed frontend URL (e.g. `https://wattwise-web-xxxx.onrender.com`), `*.onrender.com` CORS is already permitted, or you can update `FRONTEND_URL` on `wattwise-api` to match your exact custom domain.
